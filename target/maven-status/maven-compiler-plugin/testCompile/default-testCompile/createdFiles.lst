@@ -1,5 +1,10 @@
 stepDefinitions\CheckoutSteps.class
+stepDefinitions\Hooks.class
+stepDefinitions\LoginSteps.class
+pageObjects\LoginPage.class
+pageObjects\InventoryPage.class
+pageObjects\CartPage.class
+pageObjects\CheckoutPage.class
 runners\TestRunner.class
 stepDefinitions\InventorySteps.class
-stepDefinitions\LoginSteps.class
 stepDefinitions\CartSteps.class

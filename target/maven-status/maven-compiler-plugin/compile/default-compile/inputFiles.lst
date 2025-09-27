@@ -1,5 +1,5 @@
-C:\Users\mukes\eclipse-workspace\automation\src\main\java\pages\CartPage.java
-C:\Users\mukes\eclipse-workspace\automation\src\main\java\pages\CheckoutPage.java
-C:\Users\mukes\eclipse-workspace\automation\src\main\java\pages\InventoryPage.java
-C:\Users\mukes\eclipse-workspace\automation\src\main\java\pages\LoginPage.java
+C:\Users\mukes\eclipse-workspace\automation\src\main\java\utils\AlertHelper.java
+C:\Users\mukes\eclipse-workspace\automation\src\main\java\utils\ConfigReader.java
 C:\Users\mukes\eclipse-workspace\automation\src\main\java\utils\DriverManager.java
+C:\Users\mukes\eclipse-workspace\automation\src\main\java\utils\ScreenshotHelper.java
+C:\Users\mukes\eclipse-workspace\automation\src\main\java\utils\WaitHelper.java

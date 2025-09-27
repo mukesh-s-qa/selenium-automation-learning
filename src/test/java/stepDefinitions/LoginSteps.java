@@ -18,7 +18,7 @@ public class LoginSteps {
 	}
 
 	@When("I login with username {string} and password {string}")
-	public void login(String username, String password) {
+	public void login(String username, String password) throws InterruptedException {
 		loginPage.enterUsername(username);
 		loginPage.enterPassword(password);
 		loginPage.clickLogin();

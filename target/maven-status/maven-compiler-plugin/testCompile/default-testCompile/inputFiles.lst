@@ -1,5 +1,10 @@
+C:\Users\mukes\eclipse-workspace\automation\src\test\java\pageObjects\CartPage.java
+C:\Users\mukes\eclipse-workspace\automation\src\test\java\pageObjects\CheckoutPage.java
+C:\Users\mukes\eclipse-workspace\automation\src\test\java\pageObjects\InventoryPage.java
+C:\Users\mukes\eclipse-workspace\automation\src\test\java\pageObjects\LoginPage.java
 C:\Users\mukes\eclipse-workspace\automation\src\test\java\runners\TestRunner.java
 C:\Users\mukes\eclipse-workspace\automation\src\test\java\stepDefinitions\CartSteps.java
 C:\Users\mukes\eclipse-workspace\automation\src\test\java\stepDefinitions\CheckoutSteps.java
+C:\Users\mukes\eclipse-workspace\automation\src\test\java\stepDefinitions\Hooks.java
 C:\Users\mukes\eclipse-workspace\automation\src\test\java\stepDefinitions\InventorySteps.java
 C:\Users\mukes\eclipse-workspace\automation\src\test\java\stepDefinitions\LoginSteps.java

@@ -1,5 +1,5 @@
-pages\CheckoutPage.class
-pages\InventoryPage.class
-pages\LoginPage.class
-pages\CartPage.class
+utils\ScreenshotHelper.class
+utils\AlertHelper.class
+utils\ConfigReader.class
 utils\DriverManager.class
+utils\WaitHelper.class

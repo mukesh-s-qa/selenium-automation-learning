@@ -26,9 +26,8 @@ public class LoginPage {
         driver.findElement(password).sendKeys(pass);
     }
 
-    public void clickLogin() throws InterruptedException {
+    public void clickLogin() {
         driver.findElement(loginBtn).click();
-        Thread.sleep(5000);
         driver.switchTo().alert().accept();
     }
 }

@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 3.595 s <<< FAILURE! -- in runners.TestRunner
+End-to-End Purchase Flow.Successful purchase of first product -- Time elapsed: 2.854 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at stepDefinitions.CartSteps.verifyProductInCart(CartSteps.java:14)
+	at ✽.I should see the product in the cart(file:///C:/Users/mukes/eclipse-workspace/automation/src/test/resources/features/e2e_purchase.feature:9)
+

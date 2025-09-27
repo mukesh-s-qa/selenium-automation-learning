@@ -1,0 +1,5 @@
+stepDefinitions\CheckoutSteps.class
+runners\TestRunner.class
+stepDefinitions\InventorySteps.class
+stepDefinitions\LoginSteps.class
+stepDefinitions\CartSteps.class
